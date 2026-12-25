@@ -1,0 +1,19 @@
+{
+  "status": "all-origins M6 extension (full float64 precision); no model alterations",
+  "dataset_sha256": "e125471f983e98ae326e2c47e15f633bb30738e285b9ad6e54b5e364d4d66dbc",
+  "eligible_tools": 13,
+  "origins_per_horizon_per_model": 974,
+  "models": [
+    "age_only",
+    "historical_life",
+    "setup",
+    "setup_both",
+    "setup_current",
+    "setup_vibration",
+    "training_prevalence"
+  ],
+  "total_records": 20454,
+  "sklearn": "1.10.0",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2"
+}

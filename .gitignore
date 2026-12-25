@@ -1,0 +1,22 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Testing & caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter & IDE artifacts
+.ipynb_checkpoints/
+.vscode/
+
+# OS & temporary Office lock files
+~$*
+*.tmp
+.DS_Store
+Thumbs.db

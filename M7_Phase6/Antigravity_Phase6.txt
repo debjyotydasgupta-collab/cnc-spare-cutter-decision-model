@@ -1,0 +1,18 @@
+Integrate Phase 6 figures and the verified interpretation of Phase 5 into my existing Aven project, M7_Decision_Model. The extracted folder M7_Phase6 should be beside M7_Decision_Model in the aven directory. Locate both, then read their README files, Phase5_findings_revised.md and my original phase5_validation_report.md. Work only in M7_Decision_Model. Preserve previous results, original reports, data, tests and notebook cells. Leave M6 unchanged. Use existing forecasts. No model training, raw dataset download, external publication or Git push.
+
+1. Verify the inputs. Compare the project's results/tables/sensitivity_results.csv to the supplied copy by scenario, model and value. Check numerical fields to within 1e-12, respecting blanks. If the data differ, report the exact mismatch and stop before adding these figures or conclusions. Use the project Python environment. From the M7_Decision_Model root, run the existing tests and the independent check.
+
+python -m pytest -q
+python ../M7_Phase6/verify_phase5.py . --scores results/tables/sensitivity_results.csv --out phase6_verification.json
+
+Expect 13 cutters, 20,454 forecasts, 5,537 matching earlier forecast rows and 765 checked results in 85 scenarios. Investigate any failure before continuing. Preserve a record of commands and results.
+
+2. Add the supplied verifier and figure script under src/phase6/ so a collaborator can regenerate the figures from the project alone. Set default paths relative to the project root or document the explicit paths below. Preserve figure logic and the existing environment. Run from the project root.
+
+python src/phase6/make_figures.py --scores results/tables/sensitivity_results.csv --out results/figures/phase6
+
+Check the six distinct vector PDF and 600 dpi PNG pairs plus the three-page M7_Phase6_Figures.pdf. Inspect labels, signs and any cropping. Ensure the plots reflect the local data, including the 92 versus 76 five-cycle example and the 14 lower, 57 equal, 14 higher comparison for adding vibration to current.
+
+3. Append a Phase 6 section to notebooks/decision_analysis.ipynb using relative paths for the figures and captions from the supplied README. Avoid duplicates on reruns. Preserve prior outputs and validate the notebook and its links. Create phase5_validation_report_revised.md as a separate copy with the revised findings from Phase5_findings_revised.md. Keep the original technical validation, reproducibility details and source references. Use portable project-relative links and remove machine-specific paths from the copy. Verify that RQ1 covers variable utilisation, RQ3 distinguishes tied penalties from identical decisions, RQ5 uses the 51 versus 82 counterexample, and RQ6 explains the 58 to 65 reversal. Label all penalties as simulated points. The 85 schedules and penalty ratios reuse 13 cutter histories. Avoid financial, statistical significance or deployment claims.
+
+4. Update the project README with exact reproduction commands, relative links and progress. Rerun tests and the integrated verifier with explicit paths. Confirm that the original forecasts and results tables are unchanged. Save the test summary, figure checks, any issues and a list of changed files in phase6_validation_report.md. Stop at Phase 6 and show me the summary.

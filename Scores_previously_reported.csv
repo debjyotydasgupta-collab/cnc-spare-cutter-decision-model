@@ -1,0 +1,9 @@
+horizon,model,shortage_to_unused_ratio,unused_reservations,missed_failures,penalty,provenance
+5,historical_life,10,55,8,135,previous chat summary; not reverified
+5,age_only,10,38,9,128,previous chat summary; not reverified
+5,setup,10,42,5,92,previous chat summary; not reverified
+5,setup_both,10,36,4,76,previous chat summary; not reverified
+2,setup,10,,,105,previous chat summary; not reverified
+2,setup_both,10,,,105,previous chat summary; not reverified
+10,setup,10,,,58,previous chat summary; not reverified
+10,setup_both,10,,,65,previous chat summary; not reverified

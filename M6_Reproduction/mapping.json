@@ -1,0 +1,20 @@
+{
+  "tool": "TollIndex",
+  "cycle": "NumberOfCycle",
+  "remaining": "CycleToFailure",
+  "type": "MillingToolType",
+  "adoc": "ADOC",
+  "rdoc": "RDOC",
+  "holder": "ToolHolderLength",
+  "hardness": "HardnessMean",
+  "current": [
+    "Current - Spindle L1 - std",
+    "Current - Spindle L2 - std",
+    "Current - Spindle L3 - std"
+  ],
+  "vibration": [
+    "Accelerometer - Spindle +Y - std",
+    "Accelerometer - Spindle -Z - std",
+    "Accelerometer - Spindle -X - std"
+  ]
+}

@@ -1,0 +1,43 @@
+% Include after Section 6 in the main single-column draft.
+% If the master file already creates the section heading, remove the next line.
+\section{Methodology II --- Spare cutter reservation}
+\label{sec:m7-cutter-reservation}
+
+\subsection{Review timing and replacement demand}
+After cycle \(t\), the planner either reserves one compatible spare for the next \(H\) cycles or leaves it in the shared tool crib. The forecast from Section~6 gives the probability \(p\) of failure during cycles \(t+1\) through \(t+H\), inclusive. The replay ends at the first failure. Demand is therefore zero or one, and expected demand is \(p\) cutters.
+
+In the main schedule, the planner reviews after cycles 1, 6, 11 and so on. If the cutter survives the block, the spare returns to the crib at the end of the last cycle, before the next decision. Reserving it again starts a new block. We count each unused block separately.
+
+\subsection{Reservation rule and penalty}
+We assigned one point to an unused reservation and \(r\) points to a failure without a spare. The expected penalties are \(1-p\) for reserving and \(rp\) for leaving the spare in the crib.
+
+\begin{table}[htbp]
+\centering
+\caption{Incremental penalty per decision, in simulated points.}
+\label{tab:m7-block-penalty}
+\begin{tabular}{lrr}
+\hline
+Action & Failure in block & No failure in block \\
+\hline
+Reserve one spare & 0 & 1 \\
+Leave spare in crib & \(r\) & 0 \\
+\hline
+\end{tabular}
+\end{table}
+
+The planner reserves when
+\[
+1-p \leq rp \quad \Longleftrightarrow \quad p \geq \frac{1}{1+r}.
+\]
+We reserve on a tie and use unrounded probabilities. Raising \(r\) from 10 to 20 lowers the threshold from \(1/11\) (9.09\%) to \(1/21\) (4.76\%). This rule minimises expected loss for one block if the forecast equals the true failure probability.
+
+\subsection{Worked decisions at the five-cycle boundary}
+We selected two held-out forecasts from the combined model to illustrate the boundary at \(r=10\). Expected penalties below are rounded to three decimals.
+
+\noindent\textbf{Cutter 8.} At cycle 111, \(p\approx10.83\%\). Reserving costs 0.892 expected points versus 1.083 for leaving the spare in the crib. The cutter failed at cycle 116, the last cycle of the block. The spare was used and the penalty was zero.
+
+\noindent\textbf{Cutter 7.} At cycle 121, \(p\approx69.04\%\). Reserving costs 0.310 expected points versus 6.904. The cutter survived cycles 122--126, so the spare returned to the crib after cycle 126 at a penalty of one point. Failure at cycle 127 belongs to the next block.
+
+\noindent\textbf{Effect of the penalty ratio.} Cutter 8 had an estimated risk of 5.60\% at cycle 101. This falls below the threshold for \(r=10\) but above it for \(r=20\). Only the second policy reserves a spare for cycles 102--106.
+
+The total penalty equals unused reservations plus \(r\) times missed failures. These simulated points measure allocation errors and exclude purchase, transport, sensor and downtime costs.

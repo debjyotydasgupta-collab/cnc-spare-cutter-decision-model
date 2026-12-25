@@ -1,0 +1,31 @@
+{
+  "status": "reconstructed implementation; compare independently against prior pilot before citation",
+  "dataset_sha256": "e125471f983e98ae326e2c47e15f633bb30738e285b9ad6e54b5e364d4d66dbc",
+  "source_rows": 968,
+  "eligible_rows": 952,
+  "eligible_tools": 13,
+  "positive_training_rows_H5": 60,
+  "columns": {
+    "tool": "TollIndex",
+    "cycle": "NumberOfCycle",
+    "remaining": "CycleToFailure",
+    "type": "MillingToolType",
+    "adoc": "ADOC",
+    "rdoc": "RDOC",
+    "holder": "ToolHolderLength",
+    "hardness": "HardnessMean",
+    "current": [
+      "Current - Spindle L1 - std",
+      "Current - Spindle L2 - std",
+      "Current - Spindle L3 - std"
+    ],
+    "vibration": [
+      "Accelerometer - Spindle +Y - std",
+      "Accelerometer - Spindle -Z - std",
+      "Accelerometer - Spindle -X - std"
+    ]
+  },
+  "sklearn": "1.9.0",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3"
+}

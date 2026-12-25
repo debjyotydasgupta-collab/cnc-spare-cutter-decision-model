@@ -1,0 +1,15 @@
+tool,source_rows,failure_cycle,prefailure_rows,eligible_training_rows,duplicate_cycles,missing_cycles,incomplete_rows,remaining_life_inconsistencies,status
+2,48,50,47,45,34,20;32;33,0,0,included
+3,44,50,43,43,,5;9;12;39;47;48,0,0,included
+4,41,41,40,40,,,0,0,included
+5,51,54,50,50,,11;16;24,0,0,included
+6,28,30,27,27,,2;29,0,0,included
+7,124,127,123,123,,20;21;126,0,0,included
+8,116,116,115,115,,,0,0,included
+9,149,150,148,148,,147,0,0,included
+10,15,15,14,14,,,0,0,included
+11,1,1,0,0,,,0,0,no reliable prefailure records
+101,84,84,83,83,,,0,0,included
+102,82,85,81,81,,5;50;51,0,0,included
+103,60,60,59,59,,,0,0,included
+105,125,125,124,124,,,0,0,included

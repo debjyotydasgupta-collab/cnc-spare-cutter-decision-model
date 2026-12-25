@@ -1,0 +1,22 @@
+Prepare my M7 Section 7 materials for team review. The extracted M7_Phase7 folder sits beside M7_Decision_Model in the aven directory. Read Reviewer_notes.md and the integrated Phase 6 report. Work only inside M7_Decision_Model. Leave M6, the team manuscript, the original reports, all input files, existing tables and Phase 6 figures intact. Do not train a model, download data, send files or publish anything.
+
+1. From M7_Decision_Model, create a new manuscript/phase7 directory. Check for prior work before modifying it. Copy in M7_Section7.docx, section7.tex, Reviewer_notes.md, check_section7.py and the Figure5 directory from the extracted package. Keep the Word and LaTeX versions as alternatives. These are drafts for the authors.
+
+2. Run the following from the project root.
+
+python -m pytest -q
+python src/phase6/verify_phase5.py . --scores results/tables/sensitivity_results.csv --out manuscript/phase7/replay_verification.json
+python manuscript/phase7/check_section7.py data/predictions_all_origins.csv --out manuscript/phase7/M7_review_log.csv
+
+Compare the resulting 198 paired reviews against the supplied M7_review_log.csv row by row. Read the actual program output before reporting any numerical result. Confirm 13 events, five carried observations and 198 decisions per model. For H = 5 and first review 1, check the setup and combined scores of 92 and 76 at r = 10, then 140 and 134 at r = 20. Verify the examples for cutter 8 at cycles 111 and 101 and cutter 7 at cycle 121. If anything disagrees, document the exact discrepancy. Preserve the source data and avoid changing the results to match expected values.
+
+3. Check that the Word and LaTeX drafts cover both timing boundaries, the loss table, the 10 and 20 thresholds, equality, spare release and scope. If a LaTeX engine is available, compile the fragment in a temporary single-column article wrapper with six preceding sections, check for errors, and keep the fragment separate from the master manuscript. Otherwise state that it was not compiled. Record that the Word equation is an image and the editable equation is in the LaTeX source.
+
+4. Use the supplied revised Figure 5 for the optional Section 7 illustration. To reproduce the spacing, copy src/phase6/make_figures.py into manuscript/phase7 and insert the following two lines immediately before the line setting the x-axis label to 'Predicted failure probability' in panel B.
+
+a.tick_params(axis='x',pad=7)
+a.tick_params(axis='y',pad=6)
+
+Run that copy with --scores results/tables/sensitivity_results.csv --out manuscript/phase7/regenerated. Compare the new Figure 5 with the supplied version. The spacing is the only change. Retain the original Phase 6 files.
+
+5. Add a short Phase 7 draft entry and reproduction instructions to the project README. Write phase7_validation_report.md at project root with check results, unresolved issues, file locations and explicit pending reviews. Mention the difference between the software version in Section 6 and the local reconstruction, and the differing Brier conventions for constant policies. Do not invent a review, author approval or contribution. Leave final publication and merging to the team. Stop after Phase 7 and show the report.

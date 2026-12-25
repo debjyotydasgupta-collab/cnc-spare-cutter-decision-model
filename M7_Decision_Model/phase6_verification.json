@@ -1,0 +1,105 @@
+{
+  "eligible_tools": 13,
+  "forecasts": 20454,
+  "prior_rows": 5537,
+  "max_prior_probability_difference": 7.771561172376096e-16,
+  "checked_results": 765,
+  "scenarios": 85,
+  "counts_per_horizon": [
+    10,
+    25,
+    50
+  ],
+  "current_vs_both_same_penalty_different_decisions_H_s_r_count": [
+    [
+      5,
+      1,
+      20,
+      2
+    ],
+    [
+      5,
+      1,
+      50,
+      2
+    ]
+  ],
+  "failure_action_changes_H10_r10_vs_setup": [
+    {
+      "tool": 8,
+      "review": 107,
+      "change": "covered"
+    },
+    {
+      "tool": 8,
+      "review": 108,
+      "change": "covered"
+    },
+    {
+      "tool": 8,
+      "review": 109,
+      "change": "covered"
+    },
+    {
+      "tool": 8,
+      "review": 110,
+      "change": "covered"
+    },
+    {
+      "tool": 102,
+      "review": 75,
+      "change": "missed"
+    },
+    {
+      "tool": 102,
+      "review": 76,
+      "change": "missed"
+    },
+    {
+      "tool": 102,
+      "review": 77,
+      "change": "missed"
+    },
+    {
+      "tool": 102,
+      "review": 79,
+      "change": "missed"
+    },
+    {
+      "tool": 102,
+      "review": 80,
+      "change": "missed"
+    },
+    {
+      "tool": 102,
+      "review": 81,
+      "change": "missed"
+    },
+    {
+      "tool": 102,
+      "review": 82,
+      "change": "missed"
+    },
+    {
+      "tool": 102,
+      "review": 83,
+      "change": "missed"
+    },
+    {
+      "tool": 102,
+      "review": 84,
+      "change": "missed"
+    }
+  ],
+  "H10_pooled_mean_squared_error_by_outcome": {
+    "setup": {
+      "survival": 0.062381684001143405,
+      "failure": 0.5098921506266053
+    },
+    "setup_both": {
+      "survival": 0.05575355545868503,
+      "failure": 0.4774338271454894
+    }
+  },
+  "scope": "Decision replay from exported probabilities. No re-fitting. Schedules reuse 13 histories."
+}
